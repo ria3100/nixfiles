@@ -33,6 +33,7 @@
       "herdr-app"
       "hermes-desktop"
       "azookey"
+      "block-goose"
       "karabiner-elements"
       "nani"
       "notion"

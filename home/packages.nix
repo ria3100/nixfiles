@@ -40,6 +40,9 @@
     wasm-pack
     cargo-watch
 
+    # AI agents
+    goose-cli
+
     # Infra
     cloudflared
     google-cloud-sdk
