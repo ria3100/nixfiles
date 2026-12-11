@@ -1,0 +1,16 @@
+{
+  "name": "llamacpp",
+  "engine": "openai",
+  "display_name": "llama.cpp",
+  "description": "Local llama-server",
+  "api_key_env": "",
+  "base_url": "http://127.0.0.1:8080/v1/chat/completions",
+  "models": [
+    {
+      "name": "Qwen4-35B-A3B",
+      "context_limit": 65536
+    }
+  ],
+  "supports_streaming": true,
+  "requires_auth": false
+}

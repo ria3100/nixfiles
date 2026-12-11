@@ -46,6 +46,11 @@
     # Infra
     cloudflared
     google-cloud-sdk
+
+    # Media (Hermes の PLL 要約: ライブ音声の取得と分割。yt-dlp は YouTube の取得に JS ランタイムの deno を使う)
+    yt-dlp
+    ffmpeg
+    deno
   ];
 
   home.activation.installGlobalNpmPackages = lib.hm.dag.entryAfter [ "writeBoundary" ] ''

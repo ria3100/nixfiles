@@ -10,6 +10,7 @@
     ./herdr.nix
     ./herdr-browser.nix
     ./zed.nix
+    ./goose.nix
     ./idle-dim.nix
     ./key-taps.nix
   ];
