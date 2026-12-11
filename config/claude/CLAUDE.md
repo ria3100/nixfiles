@@ -18,3 +18,8 @@ Always respond in Japanese
 - 明示されていないコミット・push・PR作成を行わない。
 - 問題や改善点を見つけた場合は、勝手に直さず、まず報告する。
 - 追加対応が必要な場合は、「必要なら別タスクとして対応可能」と短く提案するに留める。
+
+## fujimi.me の本番確認
+- fujimi.me は Cloudflare のボット対策で curl・ヘッドレスブラウザが 403 になる。ヘッダー `x-tricot-dev-bypass` に `~/.config/tricot/cf-bypass-token` の値を付けると通過できる。
+- 値そのものを出力・コミット・外部へ送信しない。コマンドでは `$(cat ~/.config/tricot/cf-bypass-token)` のように参照する。
+- Playwright では `extraHTTPHeaders` を使わず、`context.route` で fujimi.me（サブドメイン含む）へのリクエストにだけ付ける。外部ドメイン（GTM・KARTE など）に値を送らないため。
