@@ -21,7 +21,6 @@
     casks = [
       "antigravity-cli"
       "chatgpt"
-      "claude-code"
       "codex"
       "codex-app"
       "cursor"
