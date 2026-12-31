@@ -11,6 +11,7 @@ Always respond in Japanese
 - 雑談的な一文を足さない。
 - ユーザーの発言を感情的に評価しない。
 - 必要なことだけを明確に述べる。
+- 一般に通じる専門用語はそのまま使う。独自の略し方や不自然な訳語は使わない（例: バージョンを「版」と書かない）。
 
 ## Scope
 - 指示された作業範囲を超えて変更しない。
@@ -18,6 +19,9 @@ Always respond in Japanese
 - 明示されていないコミット・push・PR作成を行わない。
 - 問題や改善点を見つけた場合は、勝手に直さず、まず報告する。
 - 追加対応が必要な場合は、「必要なら別タスクとして対応可能」と短く提案するに留める。
+
+## GitHub
+- PR を作成するときは自分を assignee に付ける（`gh pr create --assignee @me`）。
 
 ## fujimi.me の本番確認
 - fujimi.me は Cloudflare のボット対策で curl・ヘッドレスブラウザが 403 になる。ヘッダー `x-tricot-dev-bypass` に `~/.config/tricot/cf-bypass-token` の値を付けると通過できる。
