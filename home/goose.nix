@@ -6,5 +6,4 @@ let
 in
 {
   xdg.configFile."goose/config.yaml".source = link "config.yaml";
-  xdg.configFile."goose/custom_providers/llamacpp.json".source = link "custom_providers/llamacpp.json";
 }

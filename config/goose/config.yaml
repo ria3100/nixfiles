@@ -108,10 +108,4 @@ extensions:
     display_name: Tutorial
     timeout: 300
     bundled: true
-providers:
-  llamacpp:
-    enabled: true
-    model: Qwen4-35B-A3B
-    configured: true
-active_provider: llamacpp
 GOOSE_TELEMETRY_ENABLED: false
